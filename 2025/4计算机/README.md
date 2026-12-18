@@ -1,0 +1,9 @@
+- [数据结构](./1数据结构/README.md)
+  - [数据结构](https://github.com/xftxyz2001/se-theoretical-training/blob/a9a62dd2e5e9aacfc6d406dde462aab18571b0d3/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84.md)
+  - [数据结构-用C语言描述](https://github.com/xftxyz2001/algorithm-design-and-analysis/blob/main/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84-%E7%94%A8C%E8%AF%AD%E8%A8%80%E6%8F%8F%E8%BF%B0.md)
+- ~~[计算机组成原理](./2计算机组成原理/README.md)~~
+  - [尚硅谷计算机组成原理](https://github.com/xftxyz2001/study24/blob/main/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86.md)
+- [操作系统](./3操作系统/README.md)
+  - [王道操作系统PPT](https://github.com/xftxyz2001/se-theoretical-training/tree/a9a62dd2e5e9aacfc6d406dde462aab18571b0d3/%E7%8E%8B%E9%81%93%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9FPPT)
+- [计算机网络](./4计算机网络/README.md)
+  - [笔记：计算机网络](https://github.com/xftxyz2001/note-computer-network)
